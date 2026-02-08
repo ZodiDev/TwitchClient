@@ -1,0 +1,8 @@
+https://api.mcsrranked.com/active-matches: 404
+https://api.mcsrranked.com/active: 404
+https://api.mcsrranked.com/live: 200
+  -> Data keys: status,data
+  -> Data keys (inside data): players,liveMatches
+https://api.mcsrranked.com/matches/live: 400
+https://api.mcsrranked.com/matches/active: 400
+https://api.mcsrranked.com/record-matches: 404

@@ -1,0 +1,358 @@
+{
+  "status": "success",
+  "data": {
+    "players": 2717,
+    "liveMatches": [
+      {
+        "currentTime": 2632169,
+        "players": [
+          {
+            "uuid": "45f6f8d1ecbc43809f86859a5e434e5c",
+            "nickname": "MtrzShaDow",
+            "roleType": 1,
+            "eloRate": 1012,
+            "eloRank": 5056,
+            "country": "de"
+          }
+        ],
+        "data": {
+          "45f6f8d1ecbc43809f86859a5e434e5c": {
+            "liveUrl": "https://twitch.tv/mtrzshadow",
+            "timeline": {
+              "time": 2172215,
+              "type": "story.follow_ender_eye"
+            }
+          },
+          "2659cca9035b4a9888fe1b96c0ee6a14": {
+            "liveUrl": null,
+            "timeline": {
+              "time": 2601001,
+              "type": "story.follow_ender_eye"
+            }
+          }
+        }
+      },
+      {
+        "currentTime": 593310,
+        "players": [
+          {
+            "uuid": "fc6ac4b04da74c51b8a43f7d8ff0c096",
+            "nickname": "hctkey",
+            "roleType": 1,
+            "eloRate": 1625,
+            "eloRank": 220,
+            "country": "yt"
+          },
+          {
+            "uuid": "3ec3dccb558440aa960906158ac1271e",
+            "nickname": "Arnexlol",
+            "roleType": 1,
+            "eloRate": 1647,
+            "eloRank": 218,
+            "country": "dk"
+          }
+        ],
+        "data": {
+          "fc6ac4b04da74c51b8a43f7d8ff0c096": {
+            "liveUrl": "https://twitch.tv/hctkey",
+            "timeline": {
+              "time": 517276,
+              "type": "story.enter_the_end"
+            }
+          },
+          "3ec3dccb558440aa960906158ac1271e": {
+            "liveUrl": "https://twitch.tv/arnex_live",
+            "timeline": {
+              "time": 511845,
+              "type": "story.enter_the_end"
+            }
+          }
+        }
+      },
+      {
+        "currentTime": 632815,
+        "players": [
+          {
+            "uuid": "aa756a8da9784c16b9496f5f5fcaba09",
+            "nickname": "Czelco",
+            "roleType": 1,
+            "eloRate": 1541,
+            "eloRank": 405,
+            "country": "cz"
+          }
+        ],
+        "data": {
+          "aa756a8da9784c16b9496f5f5fcaba09": {
+            "liveUrl": "https://twitch.tv/czelco",
+            "timeline": {
+              "time": 583231,
+              "type": "story.enter_the_end"
+            }
+          },
+          "9386380ddccf45f182d435e314c7cbd3": {
+            "liveUrl": null,
+            "timeline": {
+              "time": 559858,
+              "type": "story.enter_the_end"
+            }
+          }
+        }
+      },
+      {
+        "currentTime": 618515,
+        "players": [
+          {
+            "uuid": "b7797e44bd994c6ea281073798e03d27",
+            "nickname": "lvckyruns",
+            "roleType": 1,
+            "eloRate": 1703,
+            "eloRank": 156,
+            "country": "de"
+          }
+        ],
+        "data": {
+          "b7797e44bd994c6ea281073798e03d27": {
+            "liveUrl": "https://twitch.tv/lvckyruns",
+            "timeline": {
+              "time": 594273,
+              "type": "story.enter_the_end"
+            }
+          },
+          "0d8d4d3d7d524b85a93534283f0c9498": {
+            "liveUrl": null,
+            "timeline": {
+              "time": 598852,
+              "type": "story.enter_the_end"
+            }
+          }
+        }
+      },
+      {
+        "currentTime": 65139,
+        "players": [
+          {
+            "uuid": "43237da857bc446f8bccd1cf4da3dd4c",
+            "nickname": "Isolated_Void",
+            "roleType": 0,
+            "eloRate": 822,
+            "eloRank": 9418,
+            "country": null
+          }
+        ],
+        "data": {
+          "a43eef0c5e3f4f679bf785ddf002be41": {
+            "liveUrl": null,
+            "timeline": null
+          },
+          "43237da857bc446f8bccd1cf4da3dd4c": {
+            "liveUrl": "https://twitch.tv/forcemcsr",
+            "timeline": null
+          }
+        }
+      },
+      {
+        "currentTime": 211708,
+        "players": [
+          {
+            "uuid": "ba3bbc8278da46e88149217831a52ccc",
+            "nickname": "XLowq",
+            "roleType": 0,
+            "eloRate": 1201,
+            "eloRank": 2475,
+            "country": "pl"
+          }
+        ],
+        "data": {
+          "ba3bbc8278da46e88149217831a52ccc": {
+            "liveUrl": "https://twitch.tv/xlowqmc",
+            "timeline": {
+              "time": 185524,
+              "type": "nether.find_bastion"
+            }
+          },
+          "144e90ab5c894bc5b5f379a389b02492": {
+            "liveUrl": null,
+            "timeline": {
+              "time": 167216,
+              "type": "nether.find_bastion"
+            }
+          }
+        }
+      },
+      {
+        "currentTime": 450772,
+        "players": [
+          {
+            "uuid": "2d9a5b2fc44544128a0d4aa3d2725b47",
+            "nickname": "starruns",
+            "roleType": 0,
+            "eloRate": 1389,
+            "eloRank": 957,
+            "country": "kh"
+          }
+        ],
+        "data": {
+          "2d9a5b2fc44544128a0d4aa3d2725b47": {
+            "liveUrl": "https://twitch.tv/startwitchlive",
+            "timeline": {
+              "time": 405255,
+              "type": "nether.find_fortress"
+            }
+          },
+          "9425d481f2bc445bb1195305f43e9e35": {
+            "liveUrl": null,
+            "timeline": {
+              "time": 214063,
+              "type": "story.enter_the_nether"
+            }
+          }
+        }
+      },
+      {
+        "currentTime": 379290,
+        "players": [
+          {
+            "uuid": "910e1f0d5cad4503b0ff38abda7ab8a1",
+            "nickname": "lucario_hole",
+            "roleType": 0,
+            "eloRate": 635,
+            "eloRank": 14783,
+            "country": "aq"
+          }
+        ],
+        "data": {
+          "43f4c15287bc463c890bc9478da73744": {
+            "liveUrl": null,
+            "timeline": {
+              "time": 231958,
+              "type": "nether.find_bastion"
+            }
+          },
+          "910e1f0d5cad4503b0ff38abda7ab8a1": {
+            "liveUrl": "https://twitch.tv/egasyelir",
+            "timeline": {
+              "time": 157090,
+              "type": "story.enter_the_nether"
+            }
+          }
+        }
+      },
+      {
+        "currentTime": 269726,
+        "players": [
+          {
+            "uuid": "2451d11ab291404aa438ce1edfd51b40",
+            "nickname": "sajgonek27",
+            "roleType": 1,
+            "eloRate": 1158,
+            "eloRank": 2964,
+            "country": null
+          }
+        ],
+        "data": {
+          "cd26e21ebe33427890258b87603a436f": {
+            "liveUrl": null,
+            "timeline": {
+              "time": 183990,
+              "type": "nether.find_bastion"
+            }
+          },
+          "2451d11ab291404aa438ce1edfd51b40": {
+            "liveUrl": "https://twitch.tv/sajgonek27",
+            "timeline": {
+              "time": 162185,
+              "type": "nether.find_bastion"
+            }
+          }
+        }
+      },
+      {
+        "currentTime": 256739,
+        "players": [
+          {
+            "uuid": "ac0c2ba5ec5546aea0d94fd38cd55682",
+            "nickname": "Coach_Side",
+            "roleType": 1,
+            "eloRate": 1612,
+            "eloRank": 217,
+            "country": "hu"
+          }
+        ],
+        "data": {
+          "7c694b34a17e4d539c72cb22de64cc8c": {
+            "liveUrl": null,
+            "timeline": {
+              "time": 144050,
+              "type": "nether.find_bastion"
+            }
+          },
+          "ac0c2ba5ec5546aea0d94fd38cd55682": {
+            "liveUrl": "https://twitch.tv/coach_side_mcsr",
+            "timeline": {
+              "time": 151185,
+              "type": "nether.find_bastion"
+            }
+          }
+        }
+      },
+      {
+        "currentTime": 228981,
+        "players": [
+          {
+            "uuid": "b140bbd0317d4eba89d34288f1b8f0c7",
+            "nickname": "amar1y",
+            "roleType": 1,
+            "eloRate": 2004,
+            "eloRank": 28,
+            "country": "hk"
+          }
+        ],
+        "data": {
+          "6d160110ea1e4ab3b1513b3b45c53556": {
+            "liveUrl": null,
+            "timeline": {
+              "time": 142757,
+              "type": "nether.find_bastion"
+            }
+          },
+          "b140bbd0317d4eba89d34288f1b8f0c7": {
+            "liveUrl": "https://twitch.tv/amar1y",
+            "timeline": {
+              "time": 158174,
+              "type": "nether.find_bastion"
+            }
+          }
+        }
+      },
+      {
+        "currentTime": 178521,
+        "players": [
+          {
+            "uuid": "84d86716304244c0be79a54fc368c344",
+            "nickname": "fattirusu",
+            "roleType": 1,
+            "eloRate": 1248,
+            "eloRank": 1813,
+            "country": null
+          }
+        ],
+        "data": {
+          "84d86716304244c0be79a54fc368c344": {
+            "liveUrl": "https://twitch.tv/fattirusu",
+            "timeline": {
+              "time": 155990,
+              "type": "nether.find_bastion"
+            }
+          },
+          "f9b4c952df5949e5b67219523b94a36b": {
+            "liveUrl": null,
+            "timeline": {
+              "time": 168442,
+              "type": "nether.find_bastion"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1395 @@
+[
+  {
+    "id": 6240561,
+    "type": 2,
+    "seed": {
+      "id": "m723acguk5e9d1b5",
+      "overworld": "SHIPWRECK",
+      "nether": "BRIDGE",
+      "endTowers": [
+        76,
+        103,
+        91,
+        100
+      ],
+      "variations": [
+        "biome:structure:deep_cold_ocean",
+        "type:structure:normal",
+        "biome:structure:deep_cold_ocean",
+        "type:structure:normal",
+        "bastion:triple:1",
+        "bastion:single:1",
+        "biome:bastion:nether_wastes",
+        "biome:fortress:soul_sand_valley"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "d23e687649664deea3268c9a5d9b8b10",
+        "nickname": "Dimitron_18",
+        "roleType": 0,
+        "eloRate": 973,
+        "eloRank": 5843,
+        "country": "bg"
+      },
+      {
+        "uuid": "c7a8a769590f451eb44d51b2d6aa0427",
+        "nickname": "zakrsa",
+        "roleType": 0,
+        "eloRate": 972,
+        "eloRank": 6734,
+        "country": null
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": "c7a8a769590f451eb44d51b2d6aa0427",
+      "time": 724092
+    },
+    "forfeited": true,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [
+      {
+        "uuid": "c7a8a769590f451eb44d51b2d6aa0427",
+        "change": 22,
+        "eloRate": 950
+      },
+      {
+        "uuid": "d23e687649664deea3268c9a5d9b8b10",
+        "change": -22,
+        "eloRate": 995
+      }
+    ],
+    "beginner": false,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561757,
+    "seedType": "SHIPWRECK",
+    "bastionType": "BRIDGE",
+    "tag": null
+  },
+  {
+    "id": 6240560,
+    "type": 3,
+    "seed": {
+      "id": "mamhokc4u03b3u4l",
+      "overworld": "RUINED_PORTAL",
+      "nether": "STABLES",
+      "endTowers": [
+        79,
+        88,
+        97,
+        100
+      ],
+      "variations": [
+        "type:structure:completable",
+        "biome:structure:forest",
+        "type:structure:completable",
+        "biome:structure:forest",
+        "bastion:good_gap:1",
+        "bastion:triple:1",
+        "bastion:single:2",
+        "biome:bastion:nether_wastes",
+        "biome:fortress:basalt_deltas",
+        "end_spawn:buried:56",
+        "end_tower:caged:front"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "280dfb17dfe54763be0da843763c13f1",
+        "nickname": "SugarHollow",
+        "roleType": 1,
+        "eloRate": 1122,
+        "eloRank": 3462,
+        "country": null
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": null,
+      "time": 528926
+    },
+    "forfeited": true,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [],
+    "beginner": false,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561755,
+    "seedType": "RUINED_PORTAL",
+    "bastionType": "STABLES",
+    "tag": null
+  },
+  {
+    "id": 6240559,
+    "type": 3,
+    "seed": {
+      "id": "m7231beimyhexzl2",
+      "overworld": "DESERT_TEMPLE",
+      "nether": "TREASURE",
+      "endTowers": [
+        91,
+        85,
+        79,
+        76
+      ],
+      "variations": [
+        "biome:bastion:crimson_forest",
+        "biome:fortress:nether_wastes",
+        "end_tower:caged:back"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "ec74bb7a706149268a27c9549c29714e",
+        "nickname": "wilz42",
+        "roleType": 0,
+        "eloRate": null,
+        "eloRank": null,
+        "country": null
+      },
+      {
+        "uuid": "c11a97b52eaa47679b1a09e2c1d1b78b",
+        "nickname": "Magicfood23",
+        "roleType": 0,
+        "eloRate": null,
+        "eloRank": null,
+        "country": null
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": "ec74bb7a706149268a27c9549c29714e",
+      "time": 508528
+    },
+    "forfeited": true,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [],
+    "beginner": false,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561753,
+    "seedType": "DESERT_TEMPLE",
+    "bastionType": "TREASURE",
+    "tag": null
+  },
+  {
+    "id": 6240558,
+    "type": 1,
+    "seed": {
+      "id": "m723b4puocjmfwez",
+      "overworld": "VILLAGE",
+      "nether": "STABLES",
+      "endTowers": [
+        79,
+        88,
+        94,
+        76
+      ],
+      "variations": [
+        "biome:structure:desert",
+        "biome:structure:desert",
+        "bastion:good_gap:1",
+        "bastion:triple:1",
+        "bastion:small_single:2",
+        "biome:bastion:nether_wastes",
+        "biome:fortress:soul_sand_valley",
+        "end_tower:caged:front"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "7ab89d97ae5740a5a66b1b910e56813f",
+        "nickname": "RSGl1tchless",
+        "roleType": 0,
+        "eloRate": 329,
+        "eloRank": 29115,
+        "country": null
+      },
+      {
+        "uuid": "606e2ff0ed7748429d6ce1d3321c7838",
+        "nickname": "[Ranked Bot]",
+        "roleType": 0,
+        "eloRate": null,
+        "eloRank": null,
+        "country": null
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": "606e2ff0ed7748429d6ce1d3321c7838",
+      "time": 307028
+    },
+    "forfeited": true,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [],
+    "beginner": false,
+    "botSource": 5771944,
+    "season": 10,
+    "date": 1770561751,
+    "seedType": "VILLAGE",
+    "bastionType": "STABLES",
+    "tag": null
+  },
+  {
+    "id": 6240557,
+    "type": 2,
+    "seed": {
+      "id": "m722xrphhrran8c6",
+      "overworld": "SHIPWRECK",
+      "nether": "BRIDGE",
+      "endTowers": [
+        88,
+        79,
+        85,
+        76
+      ],
+      "variations": [
+        "chest:structure:carrot",
+        "biome:structure:deep_ocean",
+        "type:structure:full",
+        "chest:structure:carrot",
+        "biome:structure:deep_ocean",
+        "type:structure:full",
+        "bastion:triple:2",
+        "biome:bastion:crimson_forest",
+        "biome:fortress:crimson_forest",
+        "end_tower:caged:front_center"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "9c87ead196f84de899df92b98e233cad",
+        "nickname": "Damerica",
+        "roleType": 0,
+        "eloRate": 751,
+        "eloRank": 11126,
+        "country": null
+      },
+      {
+        "uuid": "fedcb27f13b94a53bf3a85450c298067",
+        "nickname": "Staxes",
+        "roleType": 0,
+        "eloRate": 774,
+        "eloRank": 10533,
+        "country": null
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": null,
+      "time": 1313641
+    },
+    "forfeited": true,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [
+      {
+        "uuid": "9c87ead196f84de899df92b98e233cad",
+        "change": 0,
+        "eloRate": 751
+      },
+      {
+        "uuid": "fedcb27f13b94a53bf3a85450c298067",
+        "change": 0,
+        "eloRate": 774
+      }
+    ],
+    "beginner": false,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561750,
+    "seedType": "SHIPWRECK",
+    "bastionType": "BRIDGE",
+    "tag": null
+  },
+  {
+    "id": 6240556,
+    "type": 1,
+    "seed": {
+      "id": "m723bvmwmpw1hsrr",
+      "overworld": "VILLAGE",
+      "nether": "TREASURE",
+      "endTowers": [
+        82,
+        85,
+        94,
+        76
+      ],
+      "variations": [
+        "biome:structure:plains",
+        "biome:structure:plains",
+        "biome:bastion:crimson_forest",
+        "biome:fortress:nether_wastes",
+        "end_tower:caged:front"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "eb2ed5cfc55a49f3b6c20f1700c2a3c8",
+        "nickname": "Realis503",
+        "roleType": 0,
+        "eloRate": null,
+        "eloRank": null,
+        "country": null
+      },
+      {
+        "uuid": "f69977d4bb574660aaf83777bd0d0aa6",
+        "nickname": "Mara21111",
+        "roleType": 0,
+        "eloRate": 1,
+        "eloRank": 30720,
+        "country": "cz"
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": "eb2ed5cfc55a49f3b6c20f1700c2a3c8",
+      "time": 805817
+    },
+    "forfeited": true,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [],
+    "beginner": true,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561744,
+    "seedType": "VILLAGE",
+    "bastionType": "TREASURE",
+    "tag": null
+  },
+  {
+    "id": 6240555,
+    "type": 2,
+    "seed": {
+      "id": "m72319dv120wqc2q",
+      "overworld": "DESERT_TEMPLE",
+      "nether": "STABLES",
+      "endTowers": [
+        79,
+        94,
+        76,
+        91
+      ],
+      "variations": [
+        "chest:structure:diamond",
+        "chest:structure:diamond",
+        "bastion:good_gap:1",
+        "bastion:triple:2",
+        "bastion:small_single:1",
+        "biome:bastion:warped_forest",
+        "biome:fortress:crimson_forest",
+        "end_tower:caged:front"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "5fe70adf12a74c0b9ed0e1346408cae4",
+        "nickname": "patriarch_sasha",
+        "roleType": 0,
+        "eloRate": 686,
+        "eloRank": 12651,
+        "country": "ru"
+      },
+      {
+        "uuid": "9ba9b8131faf4b2dab34d1ba17ed86ab",
+        "nickname": "Taggsvampen",
+        "roleType": 0,
+        "eloRate": 739,
+        "eloRank": 12147,
+        "country": null
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": "9ba9b8131faf4b2dab34d1ba17ed86ab",
+      "time": 1053265
+    },
+    "forfeited": false,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [
+      {
+        "uuid": "9ba9b8131faf4b2dab34d1ba17ed86ab",
+        "change": 20,
+        "eloRate": 719
+      },
+      {
+        "uuid": "5fe70adf12a74c0b9ed0e1346408cae4",
+        "change": -20,
+        "eloRate": 706
+      }
+    ],
+    "beginner": false,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561743,
+    "seedType": "DESERT_TEMPLE",
+    "bastionType": "STABLES",
+    "tag": null
+  },
+  {
+    "id": 6240554,
+    "type": 2,
+    "seed": {
+      "id": "m722sw4itl6ubbzb",
+      "overworld": "VILLAGE",
+      "nether": "TREASURE",
+      "endTowers": [
+        85,
+        103,
+        100,
+        88
+      ],
+      "variations": [
+        "biome:structure:plains",
+        "biome:structure:plains",
+        "biome:bastion:crimson_forest",
+        "biome:fortress:warped_forest",
+        "end_spawn:buried:57"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "a9881867e5134723b7bfdd3559508c5c",
+        "nickname": "GideQ",
+        "roleType": 0,
+        "eloRate": 663,
+        "eloRank": 13443,
+        "country": null
+      },
+      {
+        "uuid": "a6885f8092ab416796bd9d178a38fd3b",
+        "nickname": "5bm",
+        "roleType": 0,
+        "eloRate": 677,
+        "eloRank": 14747,
+        "country": null
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": "a6885f8092ab416796bd9d178a38fd3b",
+      "time": 420416
+    },
+    "forfeited": true,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [
+      {
+        "uuid": "a6885f8092ab416796bd9d178a38fd3b",
+        "change": 21,
+        "eloRate": 656
+      },
+      {
+        "uuid": "a9881867e5134723b7bfdd3559508c5c",
+        "change": -21,
+        "eloRate": 684
+      }
+    ],
+    "beginner": false,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561742,
+    "seedType": "VILLAGE",
+    "bastionType": "TREASURE",
+    "tag": null
+  },
+  {
+    "id": 6240553,
+    "type": 2,
+    "seed": {
+      "id": "m722ziq4vl8qsbag",
+      "overworld": "DESERT_TEMPLE",
+      "nether": "TREASURE",
+      "endTowers": [
+        91,
+        79,
+        88,
+        82
+      ],
+      "variations": [
+        "chest:structure:diamond",
+        "chest:structure:diamond",
+        "biome:bastion:nether_wastes",
+        "biome:fortress:basalt_deltas",
+        "end_tower:caged:front_center",
+        "end_tower:caged:back_center"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "d9450c29a9a8436b8ff5b380c835a146",
+        "nickname": "Duck_Fried_Rice",
+        "roleType": 0,
+        "eloRate": 584,
+        "eloRank": 18917,
+        "country": null
+      },
+      {
+        "uuid": "cb17335170ce4d9ebc82dc484f358927",
+        "nickname": "mateszkom",
+        "roleType": 0,
+        "eloRate": 624,
+        "eloRank": 16536,
+        "country": null
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": null,
+      "time": 1224695
+    },
+    "forfeited": true,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [
+      {
+        "uuid": "d9450c29a9a8436b8ff5b380c835a146",
+        "change": 0,
+        "eloRate": 584
+      },
+      {
+        "uuid": "cb17335170ce4d9ebc82dc484f358927",
+        "change": 0,
+        "eloRate": 624
+      }
+    ],
+    "beginner": false,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561741,
+    "seedType": "DESERT_TEMPLE",
+    "bastionType": "TREASURE",
+    "tag": null
+  },
+  {
+    "id": 6240552,
+    "type": 2,
+    "seed": {
+      "id": "m7232vv6d9trmezo",
+      "overworld": "SHIPWRECK",
+      "nether": "STABLES",
+      "endTowers": [
+        103,
+        79,
+        97,
+        100
+      ],
+      "variations": [
+        "chest:structure:carrot",
+        "biome:structure:deep_lukewarm_ocean",
+        "type:structure:sideways",
+        "chest:structure:carrot",
+        "biome:structure:deep_lukewarm_ocean",
+        "type:structure:sideways",
+        "bastion:good_gap:2",
+        "bastion:triple:1",
+        "bastion:single:2",
+        "biome:bastion:nether_wastes",
+        "biome:fortress:nether_wastes",
+        "end_tower:caged:front_center"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "666101d60d5244e29e8aaf2f24f24aa8",
+        "nickname": "kanoetatsu",
+        "roleType": 0,
+        "eloRate": null,
+        "eloRank": null,
+        "country": null
+      },
+      {
+        "uuid": "c8982c60dc3f4cca8fe288d3e416a547",
+        "nickname": "Poppin_Eel",
+        "roleType": 0,
+        "eloRate": 528,
+        "eloRank": 21760,
+        "country": null
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": "c8982c60dc3f4cca8fe288d3e416a547",
+      "time": 2259827
+    },
+    "forfeited": false,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [
+      {
+        "uuid": "c8982c60dc3f4cca8fe288d3e416a547",
+        "change": 20,
+        "eloRate": 508
+      },
+      {
+        "uuid": "666101d60d5244e29e8aaf2f24f24aa8",
+        "change": null,
+        "eloRate": null
+      }
+    ],
+    "beginner": false,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561739,
+    "seedType": "SHIPWRECK",
+    "bastionType": "STABLES",
+    "tag": null
+  },
+  {
+    "id": 6240551,
+    "type": 2,
+    "seed": {
+      "id": "m723681txwc4mj8k",
+      "overworld": "VILLAGE",
+      "nether": "HOUSING",
+      "endTowers": [
+        100,
+        97,
+        103,
+        82
+      ],
+      "variations": [
+        "biome:structure:savanna",
+        "biome:structure:savanna",
+        "bastion:triple:2",
+        "biome:bastion:soul_sand_valley",
+        "biome:fortress:warped_forest",
+        "end_spawn:buried:52",
+        "end_tower:caged:back_center"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "64858295eb754646b03caead840391a2",
+        "nickname": "Casssual",
+        "roleType": 1,
+        "eloRate": 1722,
+        "eloRank": 142,
+        "country": "pl"
+      },
+      {
+        "uuid": "eb136e7e26124f8daa99e521da609135",
+        "nickname": "Frolde",
+        "roleType": 1,
+        "eloRate": 1747,
+        "eloRank": 122,
+        "country": "dk"
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": null,
+      "time": 569901
+    },
+    "forfeited": true,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [
+      {
+        "uuid": "64858295eb754646b03caead840391a2",
+        "change": 0,
+        "eloRate": 1722
+      },
+      {
+        "uuid": "eb136e7e26124f8daa99e521da609135",
+        "change": 0,
+        "eloRate": 1747
+      }
+    ],
+    "beginner": false,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561737,
+    "seedType": "VILLAGE",
+    "bastionType": "HOUSING",
+    "tag": null
+  },
+  {
+    "id": 6240550,
+    "type": 2,
+    "seed": {
+      "id": "m7235zqsi3y0ea6t",
+      "overworld": "SHIPWRECK",
+      "nether": "TREASURE",
+      "endTowers": [
+        76,
+        79,
+        91,
+        100
+      ],
+      "variations": [
+        "chest:structure:carrot",
+        "biome:structure:deep_ocean",
+        "type:structure:full",
+        "chest:structure:carrot",
+        "biome:structure:deep_ocean",
+        "type:structure:full",
+        "biome:bastion:crimson_forest",
+        "biome:fortress:soul_sand_valley",
+        "end_tower:caged:front_center"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "ad69c88ebbf1456a8c33af5a2b6a1099",
+        "nickname": "BurgerReviewerr",
+        "roleType": 0,
+        "eloRate": 1538,
+        "eloRank": 369,
+        "country": "ar"
+      },
+      {
+        "uuid": "8b00d92c3053439c941832c0e9031a83",
+        "nickname": "Bartorino",
+        "roleType": 0,
+        "eloRate": 1607,
+        "eloRank": 256,
+        "country": "dk"
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": "8b00d92c3053439c941832c0e9031a83",
+      "time": 680601
+    },
+    "forfeited": false,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [
+      {
+        "uuid": "8b00d92c3053439c941832c0e9031a83",
+        "change": 19,
+        "eloRate": 1588
+      },
+      {
+        "uuid": "ad69c88ebbf1456a8c33af5a2b6a1099",
+        "change": -19,
+        "eloRate": 1557
+      }
+    ],
+    "beginner": false,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561736,
+    "seedType": "SHIPWRECK",
+    "bastionType": "TREASURE",
+    "tag": null
+  },
+  {
+    "id": 6240549,
+    "type": 1,
+    "seed": {
+      "id": "m7239t3sjuniqdtm",
+      "overworld": "VILLAGE",
+      "nether": "HOUSING",
+      "endTowers": [
+        97,
+        88,
+        79,
+        100
+      ],
+      "variations": [
+        "biome:structure:plains",
+        "biome:structure:plains",
+        "bastion:triple:2",
+        "biome:bastion:nether_wastes",
+        "biome:fortress:nether_wastes",
+        "end_tower:caged:back"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "b3773ac693024bedb19eb1012a64ef4f",
+        "nickname": "Monkay185",
+        "roleType": 0,
+        "eloRate": null,
+        "eloRank": null,
+        "country": null
+      },
+      {
+        "uuid": "5720c271784b48e1aefb86604bff748b",
+        "nickname": "Phantom_fakee",
+        "roleType": 0,
+        "eloRate": null,
+        "eloRank": null,
+        "country": null
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": "b3773ac693024bedb19eb1012a64ef4f",
+      "time": 458960
+    },
+    "forfeited": true,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [],
+    "beginner": true,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561735,
+    "seedType": "VILLAGE",
+    "bastionType": "HOUSING",
+    "tag": null
+  },
+  {
+    "id": 6240548,
+    "type": 2,
+    "seed": {
+      "id": "m723be0q3havfxtg",
+      "overworld": "VILLAGE",
+      "nether": "STABLES",
+      "endTowers": [
+        88,
+        103,
+        76,
+        82
+      ],
+      "variations": [
+        "biome:structure:plains",
+        "biome:structure:plains",
+        "bastion:good_gap:1",
+        "bastion:triple:2",
+        "bastion:small_single:1",
+        "biome:bastion:crimson_forest",
+        "biome:fortress:nether_wastes",
+        "end_tower:caged:back_center"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "3ab18dc8230f431ebbbf8b858732cfec",
+        "nickname": "Beasthebear",
+        "roleType": 0,
+        "eloRate": 530,
+        "eloRank": 21665,
+        "country": null
+      },
+      {
+        "uuid": "16ad9d247aa140e993e9d5eea3bb4e67",
+        "nickname": "LeMucha",
+        "roleType": 0,
+        "eloRate": 234,
+        "eloRank": 30285,
+        "country": null
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": null,
+      "time": 735947
+    },
+    "forfeited": true,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [
+      {
+        "uuid": "16ad9d247aa140e993e9d5eea3bb4e67",
+        "change": 3,
+        "eloRate": 231
+      },
+      {
+        "uuid": "3ab18dc8230f431ebbbf8b858732cfec",
+        "change": -3,
+        "eloRate": 533
+      }
+    ],
+    "beginner": false,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561732,
+    "seedType": "VILLAGE",
+    "bastionType": "STABLES",
+    "tag": null
+  },
+  {
+    "id": 6240547,
+    "type": 3,
+    "seed": {
+      "id": "mamhpdbf0y5bzwyf",
+      "overworld": "RUINED_PORTAL",
+      "nether": "STABLES",
+      "endTowers": [
+        100,
+        91,
+        94,
+        88
+      ],
+      "variations": [
+        "type:structure:lava",
+        "chest:structure:looting_sword",
+        "biome:structure:beach",
+        "type:structure:lava",
+        "chest:structure:looting_sword",
+        "biome:structure:beach",
+        "bastion:good_gap:1",
+        "bastion:triple:1",
+        "bastion:single:2",
+        "biome:bastion:nether_wastes",
+        "biome:fortress:warped_forest",
+        "end_spawn:buried:56"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "dc0fb65e3c8047fca22221791a854d2b",
+        "nickname": "Dubb0",
+        "roleType": 1,
+        "eloRate": 1206,
+        "eloRank": 2391,
+        "country": null
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": null,
+      "time": 117841
+    },
+    "forfeited": true,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [],
+    "beginner": false,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561732,
+    "seedType": "RUINED_PORTAL",
+    "bastionType": "STABLES",
+    "tag": null
+  },
+  {
+    "id": 6240546,
+    "type": 2,
+    "seed": {
+      "id": "m7232yxqas282n5u",
+      "overworld": "SHIPWRECK",
+      "nether": "HOUSING",
+      "endTowers": [
+        85,
+        88,
+        103,
+        76
+      ],
+      "variations": [
+        "chest:structure:carrot",
+        "biome:structure:deep_cold_ocean",
+        "type:structure:normal",
+        "chest:structure:carrot",
+        "biome:structure:deep_cold_ocean",
+        "type:structure:normal",
+        "bastion:triple:2",
+        "biome:bastion:crimson_forest",
+        "biome:fortress:crimson_forest",
+        "end_spawn:buried:56"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "c8b1f902aed94076b3842fb243535626",
+        "nickname": "livxr",
+        "roleType": 0,
+        "eloRate": 1146,
+        "eloRank": 3110,
+        "country": "ee"
+      },
+      {
+        "uuid": "9f4f49c7eadd4dca9dae960ce5881e95",
+        "nickname": "nerfin007",
+        "roleType": 0,
+        "eloRate": 1222,
+        "eloRank": 2117,
+        "country": "ru"
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": "9f4f49c7eadd4dca9dae960ce5881e95",
+      "time": 722275
+    },
+    "forfeited": true,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [
+      {
+        "uuid": "9f4f49c7eadd4dca9dae960ce5881e95",
+        "change": 19,
+        "eloRate": 1203
+      },
+      {
+        "uuid": "c8b1f902aed94076b3842fb243535626",
+        "change": -19,
+        "eloRate": 1165
+      }
+    ],
+    "beginner": false,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561729,
+    "seedType": "SHIPWRECK",
+    "bastionType": "HOUSING",
+    "tag": null
+  },
+  {
+    "id": 6240545,
+    "type": 2,
+    "seed": {
+      "id": "m722vrw0xbzg9e84",
+      "overworld": "DESERT_TEMPLE",
+      "nether": "STABLES",
+      "endTowers": [
+        79,
+        100,
+        76,
+        91
+      ],
+      "variations": [
+        "bastion:good_gap:2",
+        "bastion:triple:1",
+        "bastion:single:1",
+        "bastion:small_single:1",
+        "biome:bastion:soul_sand_valley",
+        "biome:fortress:basalt_deltas",
+        "end_tower:caged:front"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "64bdd3e697b44e7fb465ea99af6f63e0",
+        "nickname": "_Z03Y_",
+        "roleType": 1,
+        "eloRate": 1131,
+        "eloRank": 3312,
+        "country": "no"
+      },
+      {
+        "uuid": "2a0bd805ac314b2c83c279b2d183c84a",
+        "nickname": "MrVelocity100",
+        "roleType": 0,
+        "eloRate": 1238,
+        "eloRank": 1928,
+        "country": "in"
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": "2a0bd805ac314b2c83c279b2d183c84a",
+      "time": 1282992
+    },
+    "forfeited": false,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [
+      {
+        "uuid": "2a0bd805ac314b2c83c279b2d183c84a",
+        "change": 17,
+        "eloRate": 1221
+      },
+      {
+        "uuid": "64bdd3e697b44e7fb465ea99af6f63e0",
+        "change": -17,
+        "eloRate": 1148
+      }
+    ],
+    "beginner": false,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561728,
+    "seedType": "DESERT_TEMPLE",
+    "bastionType": "STABLES",
+    "tag": null
+  },
+  {
+    "id": 6240544,
+    "type": 1,
+    "seed": {
+      "id": "m722w6m1nog8dun1",
+      "overworld": "VILLAGE",
+      "nether": "STABLES",
+      "endTowers": [
+        100,
+        97,
+        103,
+        76
+      ],
+      "variations": [
+        "biome:structure:desert",
+        "biome:structure:desert",
+        "bastion:good_gap:1",
+        "bastion:triple:1",
+        "bastion:single:1",
+        "bastion:small_single:1",
+        "biome:bastion:crimson_forest",
+        "biome:fortress:crimson_forest"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "26870e9092674f5b89a6a7ddf1861b94",
+        "nickname": "Ziemniorv23",
+        "roleType": 0,
+        "eloRate": 387,
+        "eloRank": 27722,
+        "country": null
+      },
+      {
+        "uuid": "e1e9405fca4449caad95251021ce9fbc",
+        "nickname": "mage63",
+        "roleType": 0,
+        "eloRate": null,
+        "eloRank": null,
+        "country": null
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": "e1e9405fca4449caad95251021ce9fbc",
+      "time": 422180
+    },
+    "forfeited": true,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [],
+    "beginner": true,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561728,
+    "seedType": "VILLAGE",
+    "bastionType": "STABLES",
+    "tag": null
+  },
+  {
+    "id": 6240543,
+    "type": 1,
+    "seed": {
+      "id": "m723ce7n330amf6r",
+      "overworld": "VILLAGE",
+      "nether": "TREASURE",
+      "endTowers": [
+        91,
+        103,
+        82,
+        100
+      ],
+      "variations": [
+        "biome:structure:plains",
+        "biome:structure:plains",
+        "biome:bastion:soul_sand_valley",
+        "biome:fortress:nether_wastes",
+        "end_tower:caged:back"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "3e3d06c59f1549dab6f6562445a453d2",
+        "nickname": "emeraldxx",
+        "roleType": 0,
+        "eloRate": null,
+        "eloRank": null,
+        "country": null
+      },
+      {
+        "uuid": "46cdc051c38b44048d927445344cbbcb",
+        "nickname": "Kibuk123",
+        "roleType": 0,
+        "eloRate": null,
+        "eloRank": null,
+        "country": null
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": "46cdc051c38b44048d927445344cbbcb",
+      "time": 2832324
+    },
+    "forfeited": true,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [],
+    "beginner": true,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561725,
+    "seedType": "VILLAGE",
+    "bastionType": "TREASURE",
+    "tag": null
+  },
+  {
+    "id": 6240542,
+    "type": 3,
+    "seed": {
+      "id": "mamhpoqd86q3cz2y",
+      "overworld": "DESERT_TEMPLE",
+      "nether": "HOUSING",
+      "endTowers": [
+        103,
+        94,
+        82,
+        76
+      ],
+      "variations": [
+        "chest:structure:egap",
+        "chest:structure:egap",
+        "bastion:triple:1",
+        "bastion:single:1",
+        "biome:bastion:crimson_forest",
+        "biome:fortress:crimson_forest",
+        "end_spawn:buried:58",
+        "end_tower:caged:back"
+      ]
+    },
+    "category": "ANY",
+    "gameMode": "default",
+    "players": [
+      {
+        "uuid": "c969f5568e1543efba98024efd04951d",
+        "nickname": "VampishWheat",
+        "roleType": 1,
+        "eloRate": 1509,
+        "eloRank": 466,
+        "country": "hu"
+      }
+    ],
+    "spectators": [],
+    "result": {
+      "uuid": "c969f5568e1543efba98024efd04951d",
+      "time": 759576
+    },
+    "forfeited": false,
+    "decayed": false,
+    "rank": {
+      "season": null,
+      "allTime": null
+    },
+    "vod": [],
+    "changes": [],
+    "beginner": false,
+    "botSource": null,
+    "season": 10,
+    "date": 1770561725,
+    "seedType": "DESERT_TEMPLE",
+    "bastionType": "HOUSING",
+    "tag": null
+  }
+]
